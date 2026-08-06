@@ -1,0 +1,26 @@
+{
+  "name": "Y2K✦TASKS — To-Do List",
+  "short_name": "Y2K Tasks",
+  "description": "To-do list bergaya Y2K dengan fitur pecah tugas besar jadi kecil, reminder pagi & malam. Tanpa login, semua data tersimpan lokal di perangkatmu.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b0014",
+  "theme_color": "#FF71CE",
+  "lang": "id",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}
